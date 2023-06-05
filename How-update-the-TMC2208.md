@@ -32,6 +32,9 @@ You can leave everything on default. Anything you change on the first and second
 
 > :warning: **CAUSION**: Always make sure that the driver is working afterwards before going to the next one. Because if you are doing anything wrong with writing OTP, you can't reverse it!
 
+# VREF
+Last but not least, the `VREF` has to be set on all the TMC2208. This is done by measuring the voltage between the ground of the CNC-Shield and the potentiometer. It is best practice to connect the potentiometer to the screwdriver you are using to change the `VREF. There is a [formula](https://all3dp.com/2/vref-calculator-tmc2209-tmc2208-a4988/) to calculate the `VREF, but I have found that setting it to `0.5 V` initially and then increasing it until it moves well works best. I ended up with `0.8 V` for the X, Y, and Z motors, and `1.0 V` for the Gripper motor. (NOTE: The gripper motor is smaller than the others, so this may be subject to change.)
+
 # Usefull Link collection
 * https://learn.watterott.com/silentstepstick/configurator/
 * https://youtu.be/7VHwcEroHPk
