@@ -28,7 +28,7 @@ You need to extract the ScriptComunicator and launch it with the TMC220X.scez sc
 ```
 
 A UI will appear in which you can select the port of the serial adapter. After clicking connect, the current settings are loaded.
-You can leave everything on default. Anything you change on the first and second tabs will be in RAM only. Meaning as soon as the TMC2208 loses its power, the settings will reset. You want to set 2 settings `en_SpreadCycle=1` and `TOFF=2`. If you look at the datasheet or just the text that is shown on the OTP tab in SerialCommunicator, you can see that you need to write to the registers `otp2.7` for the `en_SpreadCycle=1` and the `otp1.3` for the `TOFF=2`. You do that by selecting the number and then press the big button called "Write 1-Bit to OTP memory". Make sure that you selected the correct one. After writing those two bits, you should be done with this driver.
+You can leave everything on default. Anything you change on the first and second tabs will be in RAM only. Meaning as soon as the TMC2208 loses its power, the settings will reset. You want to set 2 settings `en_SpreadCycle=1` and `TOFF=2`. If you look at the datasheet or just the text that is shown on the OTP tab in SerialCommunicator, you can see that you need to write to the registers `otp2.7` for the `en_SpreadCycle=1` and the `otp1.1` for the `TOFF=2`. You do that by selecting the number and then press the big button called "Write 1-Bit to OTP memory". Make sure that you selected the correct one. After writing those two bits, you should be done with this driver.
 
 > :warning: **CAUSION**: Always make sure that the driver is working afterwards before going to the next one. Because if you are doing anything wrong with writing OTP, you can't reverse it!
 
